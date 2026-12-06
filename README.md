@@ -25,6 +25,7 @@ I care about reliable execution, practical automation and building systems that 
 | [Interactive engineering portfolio](https://vusky102.github.io/) | Career journey, technical capabilities and selected projects |
 | [Aura Flow engineering showcase](https://github.com/vusky102/aura-flow-showcase) | AI media workflows, asynchronous processing and system architecture |
 | [Faceless Voice engineering showcase](https://github.com/vusky102/faceless-voice-showcase) | Local-first media production, durable workflows and Apple Silicon processing |
+| [Reliable AI Agents](https://github.com/vusky102/reliable-ai-agents) | Runnable Python reference for durable tool execution, crash recovery and idempotency |
 | [Public repositories](https://github.com/vusky102?tab=repositories) | Software projects and technical experiments |
 
 ## Technology stack
