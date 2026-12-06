@@ -23,7 +23,7 @@ I care about reliable execution, practical automation and building systems that 
 | Project | Description |
 | --- | --- |
 | [Interactive engineering portfolio](https://vusky102.github.io/) | Career journey, technical capabilities and selected projects |
-| [Aura Flow](https://auraflow.kr/) | AI-powered creative applications |
+| [Aura Flow engineering showcase](https://github.com/vusky102/aura-flow-showcase) | AI media workflows, asynchronous processing and system architecture |
 | [Public repositories](https://github.com/vusky102?tab=repositories) | Software projects and technical experiments |
 
 ## Technology stack
