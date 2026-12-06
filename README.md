@@ -1,41 +1,37 @@
-# 👋 I'm Lucas Vu
+[![Son Vu (Lucas) — Engineering intelligent systems](assets/profile-banner.svg)](https://vusky102.github.io/)
 
-### **Senior Software Engineer | Full-Stack Developer | AI Enthusiast**
-Bridging the gap between robust enterprise architecture and the speed of modern "Vibe Coding." I specialize in building high-performance applications with a focus on seamless API integrations and AI-driven user experiences.
+# Building intelligent, reliable systems.
 
----
+**Senior Software Engineer · Claude Certified Architect – Professional · MBA**
 
-### 🚀 Core Expertise
-- **Frontend & Mobile:** React Native, Vite, Flutter, Dart, JavaScript/TypeScript.
-- **Backend & Data:** Oracle DB, Node.js, API Design & Integration.
-- **AI & Automation:** LLM/Chatbot Integration, Prompt Engineering, Rapid Prototyping.
-- **Methodology:** "Vibe Coding" (Leveraging AI to accelerate the build-measure-learn loop).
+Based in Seoul, South Korea. I build software at the intersection of agentic AI, enterprise infrastructure, full-stack engineering and database systems.
 
----
+[Portfolio](https://vusky102.github.io/) · [Aura Flow](https://auraflow.kr/) · [LinkedIn](https://www.linkedin.com/in/lucasvu102/)
 
-### 🛠️ Current Focus
-* 🤖 **AI Integration:** Implementing intelligent agents and chatbots into existing workflows.
-* 📱 **Mobile Performance:** Optimizing cross-platform experiences using React Native and Flutter.
-* 💾 **Data Architecture:** Managing complex schemas and performance tuning in Oracle DB.
+## Engineering focus
 
----
+| Area | Focus |
+| --- | --- |
+| Agentic AI | LLM orchestration, LangGraph, LangChain, retrieval and evaluation |
+| Software engineering | Full-stack applications, API integration and maintainable architecture |
+| Infrastructure & data | Enterprise operations, Oracle, PostgreSQL and automation |
 
-### 📈 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=vusky102&show_icons=true&theme=tokyonight" alt="Lucas's Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vusky102&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
+I care about reliable execution, practical automation and building systems that solve real operational problems.
 
----
+## Selected work
 
-### 📫 Let's Connect
-- 💼 **LinkedIn:** [linkedin.com/in/lucasvu102](https://www.linkedin.com/in/lucasvu102/)
-- 📧 **Email:** [vusky102@yahoo.com](mailto:vusky102@yahoo.com)
+| Project | Description |
+| --- | --- |
+| [Interactive engineering portfolio](https://vusky102.github.io/) | Career journey, technical capabilities and selected projects |
+| [Aura Flow](https://auraflow.kr/) | AI-powered creative applications |
+| [Public repositories](https://github.com/vusky102?tab=repositories) | Software projects and technical experiments |
 
----
-*"The best code is the code that ships fast, scales well, and solves the right problem."*
+## Technology stack
 
-<!---
-vusky102/vusky102 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**AI:** Python · LangChain · LangGraph  
+**Applications:** TypeScript · React · Java · Spring Boot · Flask  
+**Data & infrastructure:** Oracle · PostgreSQL · Docker · AWS
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/lucasvu102/) · [Portfolio](https://vusky102.github.io/)
