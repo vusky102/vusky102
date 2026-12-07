@@ -2,11 +2,16 @@
 
 # Building intelligent, reliable systems.
 
-**Senior Software Engineer · Claude Certified Architect – Professional · MBA**
+**Senior Software Engineer · Claude Certified Architect & Developer (Professional) · MBA**
 
 Based in Seoul, South Korea. I build software at the intersection of agentic AI, enterprise infrastructure, full-stack engineering and database systems.
 
 [Portfolio](https://vusky102.github.io/) · [Aura Flow](https://auraflow.kr/) · [LinkedIn](https://www.linkedin.com/in/lucasvu102/)
+
+## Certifications
+
+- Claude Certified Architect – Professional (Anthropic)
+- [Claude Certified Developer – Professional](https://www.credly.com/go/O1hejERP) (Anthropic, December 2026; expires December 2027)
 
 ## Engineering focus
 
